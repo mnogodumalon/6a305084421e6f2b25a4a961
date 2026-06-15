@@ -1,0 +1,8 @@
+- Kundenverwaltung (kundenverwaltung): vorname[string/text], nachname[string/text], telefon[string/tel], email[string/email], strasse[string/text], hausnummer[string/text], postleitzahl[string/text], ort[string/text], notizen[string/textarea]
+- Katzenerfassung (katzenerfassung): katzenname[string/text], rasse[string/text], geburtsdatum[date/date], geschlecht[lookup/radio], farbe[string/text], impfstatus[string/text], medikamente[string/textarea], besonderheiten[string/textarea], besitzer[applookup/select]
+  → besitzer links to app_id 6a3050852e0656d476a5ea3d
+- Zusatzleistungen (zusatzleistungen): beschreibung[string/textarea], preis[number], leistungsname[string/text]
+- Buchungsverwaltung (buchungsverwaltung): anreisedatum[date/date], abreisedatum[date/date], status[lookup/select], kunde[applookup/select], katze[applookup/select], zusatzleistungen[multipleapplookup/select], buchungsnotizen[string/textarea]
+  → kunde links to app_id 6a3050852e0656d476a5ea3d
+  → katze links to app_id 6a30508529d39d2825d9ff33
+  → zusatzleistungen links to app_id 6a3050845f58acb9cac272a4

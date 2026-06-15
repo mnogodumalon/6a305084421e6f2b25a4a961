@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "forms": [
+    {
+      "entity": "kundenverwaltung",
+      "app_id": "6a3050852e0656d476a5ea3d",
+      "path": "/rest/apps/6a3050852e0656d476a5ea3d/records",
+      "allowed_fields": [
+        "vorname",
+        "nachname",
+        "telefon",
+        "email",
+        "strasse",
+        "hausnummer",
+        "postleitzahl",
+        "ort",
+        "notizen"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Kundenverwaltung — Formular"
+    },
+    {
+      "entity": "katzenerfassung",
+      "app_id": "6a30508529d39d2825d9ff33",
+      "path": "/rest/apps/6a30508529d39d2825d9ff33/records",
+      "allowed_fields": [
+        "katzenname",
+        "rasse",
+        "geburtsdatum",
+        "geschlecht",
+        "farbe",
+        "impfstatus",
+        "medikamente",
+        "besonderheiten"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Katzenerfassung — Formular"
+    },
+    {
+      "entity": "zusatzleistungen",
+      "app_id": "6a3050845f58acb9cac272a4",
+      "path": "/rest/apps/6a3050845f58acb9cac272a4/records",
+      "allowed_fields": [
+        "beschreibung",
+        "preis",
+        "leistungsname"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Zusatzleistungen — Formular"
+    },
+    {
+      "entity": "buchungsverwaltung",
+      "app_id": "6a30508571126efb1d6a3d90",
+      "path": "/rest/apps/6a30508571126efb1d6a3d90/records",
+      "allowed_fields": [
+        "anreisedatum",
+        "abreisedatum",
+        "status",
+        "zusatzleistungen",
+        "buchungsnotizen"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Buchungsverwaltung — Formular"
+    }
+  ]
+}

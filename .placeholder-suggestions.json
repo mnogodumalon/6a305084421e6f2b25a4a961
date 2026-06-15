@@ -1,0 +1,37 @@
+{
+  "KundenverwaltungDialog.tsx": {
+    "vorname": "z. B. Petra",
+    "nachname": "z. B. Müller",
+    "email": "z. B. petra@example.de",
+    "strasse": "z. B. Hauptstraße",
+    "hausnummer": "z. B. 42",
+    "postleitzahl": "z. B. 12345",
+    "ort": "z. B. Berlin",
+    "notizen": "Allergien, Besonderheiten, Kontaktperson..."
+  },
+  "KatzenerfassungDialog.tsx": {
+    "katzenname": "z. B. Whiskers",
+    "rasse": "z. B. Britisch Kurzhaar",
+    "geburtsdatum": "Wann wurde die Katze geboren?",
+    "geschlecht": "Geschlecht wählen",
+    "farbe": "z. B. Grau getigert",
+    "impfstatus": "z. B. Aktuell, Tollwut gültig",
+    "medikamente": "Regelmäßige Medikamente, Dosierung...",
+    "besonderheiten": "Temperament, Aggressionen, Zahnstatus...",
+    "besitzer": "Besitzer aus Liste wählen"
+  },
+  "ZusatzleistungenDialog.tsx": {
+    "leistungsname": "z. B. Tägliche Spielstunde",
+    "beschreibung": "Detaillierte Beschreibung der Leistung...",
+    "preis": "z. B. 15,00"
+  },
+  "BuchungsverwaltungDialog.tsx": {
+    "anreisedatum": "Wann kommt die Katze an?",
+    "abreisedatum": "Wann wird sie abgeholt?",
+    "status": "Wähle Buchungsstatus",
+    "kunde": "Kunde aus Liste wählen",
+    "katze": "Katze aus Liste wählen",
+    "zusatzleistungen": "Gewünschte Zusatzleistungen wählen",
+    "buchungsnotizen": "Spezielle Wünsche, Hinweise zur Betreuung..."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "entities": {
+    "Kundenverwaltung": {
+      "placeholders_set": 8,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Reine Stammdatenverwaltung (Name, Adresse, Kontakt) — keine Number-Felder, keine Datumspaare, keine Berechnungen möglich"
+    },
+    "Katzenerfassung": {
+      "placeholders_set": 9,
+      "defaults_keys": ["geschlecht"],
+      "computed_keys": [],
+      "reason": "Katzen-Stammdaten mit Attributen — einzelnes Datumfeld (Geburtsdatum) ohne Pair, keine Preisfelder, keine Berechnungen"
+    },
+    "Zusatzleistungen": {
+      "placeholders_set": 3,
+      "defaults_keys": ["preis"],
+      "computed_keys": [],
+      "reason": "Stammdaten für Services mit Preis — ein Number-Feld (preis) als Basiswert, nicht berechenbar"
+    },
+    "Buchungsverwaltung": {
+      "placeholders_set": 7,
+      "defaults_keys": ["anreisedatum", "abreisedatum", "status"],
+      "computed_keys": ["_buchung_dauer_nächte", "buchung_zusatzleistungen_gesamt"],
+      "reason": "Aufenthalts-Entity mit Datumspaar (anreisedatum/abreisedatum). Dauer-Berechnung (a.2) obligatorisch für Dialog-Hinweis. Zusatzleistungen-Summe (MODUS-2 sumOver) für Gesamtkosten-Hinweis, da kein Zimmer-Tagespreis vorhanden"
+    }
+  }
+}
